@@ -1,0 +1,598 @@
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* FUENTE GENERAL */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.6;
+    scroll-behavior: smooth;
+}
+
+/* NAVBAR */
+header {
+    background-color: #0d1b2a;
+    position: fixed;
+    width: 100%;
+    top: 0;
+    z-index: 1000;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 60px;
+}
+
+.logo {
+    font-family: 'playfair display', serif;
+    font-size: 26px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    color: white;
+    cursor: pointer;
+    position: relative;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    transition: 0.4s ease;
+}
+
+.logo-img {
+    width: 60px;
+    height: 60px;
+    object-fit: cover;
+    border-radius: 50%;
+}
+
+
+
+/* Apellido un poco más ligero */
+.apellido {
+    font-weight: 400;
+}
+
+/* Línea elegante animada */
+.logo::after {
+    content: "";
+    position: absolute;
+    width: 0%;
+    height: 2px;
+    background-color: #00b4d8;
+    left: 0;
+    bottom: -5px;
+    transition: 0.4s ease;
+}
+
+/* Hover elegante */
+.logo:hover {
+    color: #00b4d8;
+    transform: translateY(-2px);
+}
+
+.logo:hover::after {
+    width: 100%;
+}
+
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 30px;
+}
+
+.nav-links a {
+    font-family: 'playfair display', serif;
+    color: white;
+    text-decoration: none;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+.nav-links a:hover {
+    color: #00b4d8;
+}
+
+/* SECCIONES */
+.section {
+    padding: 120px 80px;
+    min-height: 100vh;
+}
+
+.inicio {
+    background: linear-gradient(135deg, #0f3c6e 0%, #1a55a8 40%, #ffffff 100%);
+    display: flex;
+    align-items: center;
+}
+
+
+.contenedor-flex {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 50px;
+}
+
+.texto {
+    flex: 1;
+}
+
+.contenido-inicio {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+    padding: 80px;
+}
+
+.contenido-inicio .texto {
+    flex: 1;
+}
+
+.contenido-inicio .imagen img {
+    width: 280px;
+    border-radius: 50%;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+    transition: transform 0.3s ease;
+}
+
+.contenido-inicio .imagen img:hover {
+    transform: scale(1.05);
+}
+
+
+#sobre {
+    background: linear-gradient(135deg, #cfe7ff 0%, #f8fbff 60%, #ffffff 100%);
+}
+
+
+#sobre h2 {
+    font-size: 42px;
+    font-weight: 900;
+    color: #0f3c6e;
+    margin-bottom: 25px;
+}
+
+#sobre p {
+    font-family: 'Inter', sans-serif;
+    font-size: 18px;
+    line-height: 1.9;
+    font-weight: 400;
+    color: #334155;
+}
+
+
+#sobre .texto {
+    border-left: 4px solid #1a55a8;
+    padding-left: 25px;
+}
+
+.estadisticas {
+    margin-top: 40px;
+    max-width: 600px;
+}
+
+.stat {
+    margin-bottom: 20px;
+}
+
+.stat span {
+    font-family: 'Inter', sans-serif;
+    font-weight: 500;
+    color: #0f3c6e;
+    display: block;
+    margin-bottom: 6px;
+}
+
+.barra {
+    width: 100%;
+    height: 8px;
+    background-color: #e2e8f0;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.progreso {
+    height: 100%;
+    border-radius: 10px;
+    background: linear-gradient(to right, #1a55a8, #60a5fa);
+    width: 0;
+}
+
+
+
+#experiencia h2 {
+    color: #1d3557;
+}
+
+
+.inicio h2 {
+    font-size: 48px;
+    font-weight: 900;
+    color: #0f3c6e;
+    opacity: 0; /* empieza invisible para animación */
+    transform: translateY(30px);
+    animation: aparecerElegante 1s ease-out forwards;
+    animation-delay: 0.3s; /* aparece después de 0.3s */
+}
+
+
+
+
+
+
+
+.inicio p {
+    font-family: 'DM Sans', sans-serif;
+    font-size: 18px;
+    font-weight: 400;
+}
+
+
+
+.fondo-claro {
+    background-color: #e9eff5;
+}
+
+
+.section h2 {
+    font-family: 'Montserrat', sans-serif;
+    margin-bottom: 20px;
+    font-size: 41px;
+    font-weight: 900;
+    color: #131d4e;
+}
+
+
+
+.section p {
+    font-size: 20px;
+    /* Más elegante */
+    line-height: 1.8;
+    color: #130d32;
+}
+
+
+.section ul {
+    margin-top: 15px;
+    padding-left: 20px;
+}
+
+#contacto {
+    background-color: #ffffff;
+    border-top: 1px solid #dde3ea;
+}
+
+
+/* FOOTER */
+footer {
+    background-color: #0d1b2a;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+.bd {
+    animation: crecerBD 1.5s ease forwards;
+}
+
+.html {
+    animation: crecerHTML 1.5s ease forwards;
+}
+
+.css {
+    animation: crecerCSS 1.5s ease forwards;
+}
+
+.porcentaje {
+    display: inline-block;
+    margin-left: 10px;
+    font-weight: 700;
+    color: #1a55a8;
+    font-family: 'Inter', sans-serif;
+    opacity: 0;
+    animation: aparecer 1.5s forwards;
+    animation-delay: 0.5s;
+    /* aparece un poco después de la barra */
+}
+
+/* Animaciones de las barras */
+.progreso {
+    height: 100%;
+    border-radius: 10px;
+    background: linear-gradient(to right, #1a55a8, #60a5fa);
+    width: 0;
+}
+
+.experiencias-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+    margin-top: 30px;
+}
+
+.experiencia-card {
+    background-color: #ffffff;
+    border-left: 4px solid #1a55a8;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+    transform: translateY(30px);
+    opacity: 0;
+    animation: aparecerCard 0.8s forwards;
+}
+
+.experiencia-card:nth-child(1) {
+    animation-delay: 0.2s;
+}
+
+.experiencia-card:nth-child(2) {
+    animation-delay: 0.4s;
+}
+
+.experiencia-card:nth-child(3) {
+    animation-delay: 0.6s;
+}
+
+.experiencia-card:nth-child(4) {
+    animation-delay: 0.8s;
+}
+
+.experiencia-card h3 {
+    color: #0f3c6e;
+    font-family: 'Montserrat', sans-serif;
+    margin-bottom: 8px;
+}
+
+.experiencia-card p {
+    color: #334155;
+    font-family: 'Inter', sans-serif;
+    font-size: 16px;
+    line-height: 1.6;
+}
+
+/* Contenedor de estrellas */
+.estrellas {
+    display: inline-block;
+    margin-top: 10px;
+    color: #ddd; /* color base gris */
+    font-size: 20px;
+    position: relative;
+}
+
+/* Estilo de cada estrella */
+.estrellas span {
+    display: inline-block;
+    transition: transform 0.3s ease, color 0.3s ease, text-shadow 0.3s ease;
+    cursor: pointer;
+    color: #ddd; /* base gris */
+}
+
+/* Llenado de estrellas según data-rating usando nth-child */
+.estrellas span:nth-child(-n+4) { /* Ejemplo: llenar 4 estrellas */
+    color: #ffc107; /* dorado */
+    animation: llenarEstrella 0.8s forwards;
+}
+
+
+
+/* Hover: estrellas se agrandan, rotan y brillan */
+.estrellas span:hover {
+    transform: scale(1.5) rotate(-15deg);
+    color: #ffdd57;
+    text-shadow: 0 0 8px #ffdd57, 0 0 12px #ffd700, 0 0 15px #fffacd;
+}
+
+/* Hover de estrellas siguientes (efecto dinámico) */
+.estrellas span:hover ~ span {
+    transform: scale(1.2);
+    text-shadow: 0 0 5px #ffdd57, 0 0 8px #ffd700;
+}
+
+.contacto-panel {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 30px;
+    margin-top: 20px;
+    justify-content: center;
+}
+
+.contacto-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-decoration: none;
+    color: #0f3c6e;
+    transition: transform 0.3s ease, color 0.3s ease;
+}
+
+.contacto-item img {
+    width: 50px;
+    height: 50px;
+    margin-bottom: 10px;
+    transition: transform 0.3s ease, filter 0.3s ease;
+}
+
+.contacto-item span {
+    font-family: 'Inter', sans-serif;
+    font-weight: 500;
+    font-size: 16px;
+}
+
+.contacto-item:hover {
+    transform: translateY(-5px);
+    color: #1a55a8;
+}
+
+.contacto-item:hover img {
+    transform: scale(1.2);
+    filter: brightness(1.2);
+}
+.contacto-item {
+    box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+    border-radius: 12px;
+    padding: 15px;
+    background-color: #ffffff;
+}
+#contacto {
+    background: linear-gradient(135deg, #f0f4f8, #dbe7f2);
+    padding: 80px 20px;
+}
+#contacto h2 {
+    text-align: center;
+    position: relative;
+    margin-bottom: 40px;
+}
+
+#contacto h2::after {
+    content: '';
+    width: 80px;
+    height: 3px;
+    background-color: #1a55a8;
+    display: block;
+    margin: 10px auto 0;
+    border-radius: 2px;
+}
+.contacto-item {
+    opacity: 0;
+    transform: translateY(20px);
+    animation: aparecerContacto 0.8s forwards;
+}
+
+.contacto-item:nth-child(1) { animation-delay: 0.2s; }
+.contacto-item:nth-child(2) { animation-delay: 0.4s; }
+.contacto-item:nth-child(3) { animation-delay: 0.6s; }
+.contacto-item:nth-child(4) { animation-delay: 0.8s; }
+
+
+
+
+
+/* ========================= */
+/* 📱 RESPONSIVE CELULAR */
+/* ========================= */
+@media (max-width: 768px) {
+
+    .navbar {
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 20px;
+    }
+
+    .nav-links {
+        flex-direction: column;
+        gap: 15px;
+        margin-top: 15px;
+    }
+
+    .section {
+        padding: 140px 20px;
+    }
+
+    .inicio {
+        text-align: center;
+        justify-content: center;
+    }
+
+    .inicio h2 {
+        font-size: 26px;
+    }
+
+    .section h2 {
+        font-size: 24px;
+    }
+
+    .section p,
+    .section li {
+        font-size: 16px;
+    }
+
+}
+
+@media (max-width: 768px) {
+
+    .contenedor-flex {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .imagen img {
+        width: 220px;
+        margin-top: 20px;
+    }
+
+    .section h2 {
+        font-size: 32px;
+    }
+
+    .section p {
+        font-size: 17px;
+    }
+}
+
+/* Barra animada */
+@keyframes crecerBD {
+    to {
+        width: 60%;
+    }
+}
+
+@keyframes crecerHTML {
+    to {
+        width: 70%;
+    }
+}
+
+@keyframes crecerCSS {
+    to {
+        width: 65%;
+    }
+}
+
+/* Aparecer número */
+@keyframes aparecer {
+    to {
+        opacity: 1;
+    }
+}
+
+/* Animación de entrada */
+@keyframes aparecerCard {
+    to {
+        transform: translateY(0);
+        opacity: 1;
+    }
+}
+
+/* Animación progresiva */
+@keyframes llenarEstrella {
+    from {
+        color: #ddd;
+    }
+
+    to {
+        color: #ffc107;
+    }
+}
+/* Animación de llenado */
+@keyframes llenarEstrella {
+    from { color: #ddd; text-shadow: none; transform: scale(0.8); }
+    to { color: #ffc107; text-shadow: 0 0 6px #ffc107, 0 0 10px #ffea85; transform: scale(1); }
+}
+@keyframes aparecerContacto {
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+/* Asegúrate de tener esta keyframe */
+@keyframes aparecerElegante {
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
